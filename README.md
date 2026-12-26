@@ -4,7 +4,7 @@ A React dashboard for exploring stocks, maintaining a watchlist and tracking a p
 
 ![Stock Vision dashboard](https://github.com/user-attachments/assets/c66eed0a-315a-470c-b6ee-931e38821679)
 
-## Run locally
+## How to Run
 
 ```sh
 git clone https://github.com/bhavyashah81/Stock-Vision.git
@@ -15,7 +15,7 @@ npm start
 
 Open http://localhost:3000.
 
-## Example workflow
+## Example Use Case
 
 1. Search for a ticker such as AAPL.
 2. Explore the price chart and add the ticker to your watchlist.
@@ -26,7 +26,7 @@ The dashboard uses browser storage for personal state. Market prices, news and d
 
 ![Portfolio management](https://github.com/user-attachments/assets/e08e9e1a-ebaa-49f3-9f5f-38d0cd7a2d64)
 
-## Technology
+## Technologies Used
 
 React 18, JavaScript, Axios, Highcharts and browser localStorage. External integrations include Twelve Data, Bing News and Reddit.
 
