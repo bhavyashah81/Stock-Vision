@@ -1,52 +1,39 @@
 # Stock Vision
-A financial dashboard that consolidates stock market data, portfolio management, and social sentiment analysis into a single, user-friendly interface for traders and investors.
 
-## Features
-- **Portfolio Management**: Track your stock investments with real-time price updates, percentage changes, and total portfolio value calculations
-- **Custom Watchlist**: Monitor favorite stocks with live price feeds and percentage change indicators
-- **Interactive Stock Charts**: Visualize historical price trends with dynamic Highcharts integration and real-time stock information
-- **Real-Time News Integration**: Stay informed with personalized news feeds for specific stock tickers powered by Bing News API
-- **Reddit Sentiment Analysis**: Discover relevant Reddit discussions with customizable sorting (Trending, Most Upvoted, Most Recent)
-- **Persistent Data Storage**: Automatic saving of portfolio and watchlist data using localStorage
-- **Stock Search & Selection**: Quick ticker search functionality with input validation and error handling
+A React dashboard for exploring stocks, maintaining a watchlist and tracking a personal portfolio alongside charts, news and Reddit discussions.
 
-## Technologies and Languages Used
-**Languages**: JavaScript, HTML, CSS, JSX  
-**Libraries/Frameworks**: React, Axios, Highcharts  
-**APIs**: Twelve Data API, Bing News API, Reddit API
+![Stock Vision dashboard](https://github.com/user-attachments/assets/c66eed0a-315a-470c-b6ee-931e38821679)
 
-## How to Run the Project
+## Run locally
 
-```bash
+```sh
+git clone https://github.com/bhavyashah81/Stock-Vision.git
+cd Stock-Vision
 npm install
 npm start
 ```
 
-This will:
-- Launch the dashboard
-- Load saved portfolio and watchlist from browser storage
-- Enable real-time stock price tracking
-- Fetch news and Reddit discussions for selected tickers
-- Display interactive charts with historical data
-- Allow adding/removing stocks from portfolio and watchlist
+Open http://localhost:3000.
 
-## Dependencies
+## Example workflow
 
-Install required packages:
+1. Search for a ticker such as AAPL.
+2. Explore the price chart and add the ticker to your watchlist.
+3. Add a sample holding to the portfolio and review its value.
+4. Browse related discussions and save research notes.
 
-```bash
-npm install
+The dashboard uses browser storage for personal state. Market prices, news and discussions depend on external providers, credentials and rate limits. The original Bing News integration may no longer be available. This project is a learning tool, not a trading platform or a guaranteed live market feed.
+
+![Portfolio management](https://github.com/user-attachments/assets/e08e9e1a-ebaa-49f3-9f5f-38d0cd7a2d64)
+
+## Technology
+
+React 18, JavaScript, Axios, Highcharts and browser localStorage. External integrations include Twelve Data, Bing News and Reddit.
+
+## Build
+
+```sh
+npm run build
 ```
 
-Required packages:
-- react >= 18.3.1
-- react-dom >= 18.3.1
-- axios >= 1.7.9
-- highcharts >= 11.4.8
-- highcharts-react-official >= 3.2.1
-- chart.js >= 4.4.7
-- react-chartjs-2 >= 5.3.0
-- react-scripts >= 5.0.1
-
-![Stock Vision Dashboard](https://github.com/user-attachments/assets/c66eed0a-315a-470c-b6ee-931e38821679)
-![Portfolio Management](https://github.com/user-attachments/assets/e08e9e1a-ebaa-49f3-9f5f-38d0cd7a2d64)
+Do not put private API credentials in a frontend bundle or commit them to the repository. A production deployment should proxy authenticated provider requests through a backend.
